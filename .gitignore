@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.env
+.env.*
+
+*.log
+
+.idea/
+.vscode/
+
+invoices/*.pdf
+
+.DS_Store
+Thumbs.db
+
+# Local password reset utility
+reset_user_passwords.py
