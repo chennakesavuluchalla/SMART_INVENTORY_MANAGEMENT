@@ -1,4 +1,4 @@
-Smart Inventory & Sales Management System
+Smart Inventory & Sales Management System:
 
 A console-based Inventory and Sales Management System developed using Python 3.12 and MySQL 8.0.
 
@@ -6,7 +6,8 @@ This application helps businesses manage products, inventory, suppliers, custome
 
 The project emphasizes database integrity, transaction management, security, and reliable inventory tracking.
 
-Features
+
+Features:
 
 User Authentication: Secure login with password hashing and account lockout.
 
@@ -38,7 +39,8 @@ Audit Logs: Track important user and inventory activities.
 
 Transaction Management: Use database transactions and rollback for data consistency.
 
-Technologies Used
+
+Technologies Used:
 
 Technology
 
@@ -68,7 +70,8 @@ VS Code / Python IDLE
 
 Development environment
 
-Project Structure
+
+Project Structure:
 
 SMART_INVENTORY_MANAGEMENT/
 ├── models/
@@ -88,7 +91,8 @@ SMART_INVENTORY_MANAGEMENT/
 ├── .gitignore
 └── README.md
 
-Directory Description
+
+Directory Description:
 
 models/ – Defines application data models.
 
@@ -112,7 +116,8 @@ db_connection.py – Handles MySQL database connectivity.
 
 main.py – Application entry point.
 
-Database Setup
+
+Database Setup:
 
 Install MySQL Server 8.0 and MySQL Workbench.
 
@@ -130,7 +135,8 @@ The schema_test.sql file creates a separate database named inventory_schema_test
 
 Note: The schema scripts define database structure. They do not populate the application with ready-to-use accounts or sample business records.
 
-Installation
+
+Installation:
 
 1. Install Python
 
@@ -138,10 +144,9 @@ Install Python 3.12 or a compatible version.
 
 2. Clone the Repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git clone https://github.com/chennakesavuluchalla/SMART_INVENTORY_MANAGEMENT.git
 cd SMART_INVENTORY_MANAGEMENT
 
-Replace YOUR_GITHUB_REPOSITORY_URL with your GitHub repository URL.
 
 3. Install Required Packages
 
@@ -167,7 +172,9 @@ python main.py
 
 Log in using an active application account.
 
-Security and Reliability
+
+
+Security and Reliability:
 
 The application incorporates the following security and reliability practices:
 
@@ -189,13 +196,17 @@ CHECK constraints for data validation.
 
 Audit logging for important operations.
 
-Testing
+
+
+Testing:
 
 Selected automated test suites have been executed successfully, covering authentication, password security, authorization, and several management operations.
 
 Manual application checks have also been performed across the major management modules, reports, dashboard, and PDF invoice generation.
 
-Project Status
+
+
+Project Status:
 
 The core modules of the Smart Inventory & Sales Management System have been implemented.
 
@@ -233,10 +244,14 @@ Export reports to Excel.
 
 Improved concurrent user management.
 
-Author
+
+
+Author:
 
 Developed as a Python and MySQL project demonstrating database management, software architecture, security, and business application development.
 
-License
+
+
+License:
 
 This project is developed for educational and demonstration purposes.
